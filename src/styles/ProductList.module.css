@@ -1,0 +1,179 @@
+.search_bar_container {
+    position: relative;
+    /* height: 23vh; */
+    display: flex;
+    justify-content: center;
+}
+.search_bar {
+        padding: 0.5em;
+    width: max-content;
+    border-radius: 0.4em;
+    background-color: #9edc9e;
+    border: 0.1em dotted black;
+    margin-top: 5em;
+    margin-bottom: 1em;
+}
+.search_input {
+        border: 0.1em solid black;
+    border-right: none;
+}
+.search_btn {
+    cursor: default !important;
+}
+.rope_image {
+    height: 5rem;
+    position: absolute;
+}
+/* product list */
+/* Base styles */
+.heading {
+  margin-bottom: 1.5em;
+  /* margin-top: 4em; */
+  margin-left: 1em;
+  font-family: Arial, sans-serif;
+}
+
+/* Grid layout */
+.cards {
+  display: grid;
+    gap: 1.5em;
+    grid-template-columns: repeat(auto-fit, minmax(15em, 0.3fr));
+    max-width: 144em;
+    margin: 0 auto;
+    padding: 0 1em 1em 1em;
+}
+
+/* Individual card */
+ .card {
+   background: #fff;
+    border-radius: 1em;
+    box-shadow: 0 0.1em 1.1em rgb(0 0 0 / 36%);
+    display: flex;
+    flex-direction: column;
+    border: 0.1em solid #00000033
+} 
+
+.card img {
+ width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: contain;
+     transition: transform 0.3s ease-in-out; /* smooth effect */
+     padding: 0.3em;
+}
+
+.card:hover img {
+  transform: scale(1.1); /* slightly bigger */
+}
+
+/* Card body */
+.card_body {
+      padding: 1em;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    height: 62%;
+    justify-content: space-between;
+}
+
+.card_title {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+/* Button */
+.first_btn {
+      background: #3949AB;
+    color: white;
+    /* text-decoration: none; */
+    padding: 0.5em 1em;
+    border-radius: 0.5em;
+    font-size: 0.9em;
+    font-weight: 600;
+    border: 0;
+    }
+    .first_btn:hover {
+        background-color: black;
+    }
+.second_btn {
+    background: white;
+    /* color: #fff; */
+    /* text-decoration: none; */
+    padding: 0.5em 1em;
+    border-radius: 0.5em;
+    font-size: 0.9em;
+    font-weight: 600;
+    border: 0.1em solid #1d4ed8;
+    cursor: default;
+}
+
+.price {
+    display: flex;
+    justify-content: space-between;
+}
+.price_amount {
+    font-size: 1.5em;
+    color: green;
+}
+.card_category {
+        background-color: #80808036;
+    padding: 0.5em;
+    border-radius: 1em;
+}
+.btn_container {
+    display: flex;
+    justify-content: space-between;
+}
+.btn_link {
+    color: white;
+    text-decoration: none;
+}
+.second_btn_link {
+    color: #1d4ed8 !important;
+    /* text-decoration: none !important; */
+    cursor: default;
+}
+/* item add message */
+.added_message {
+   color: black;
+    background-color: beige;
+    position: fixed;
+    top: 13%;
+    right: 0.5%;
+    text-align: center;
+    padding: 0.3em;
+    border: 0.1em dotted;
+    border-radius: 2em 1em 2em 1em;
+}
+/* products loading */
+.loader_container {
+      display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 13em;
+}
+
+.loader {
+  border: 0.3em solid #f3f3f3;
+    border-top: 0.3em solid black;
+    border-radius: 50%;
+    width: 5em;
+    height: 5em;
+ animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+/* ---- */
+.product_image {
+    cursor: pointer;
+}
+/* media queries */
+@media (max-width: 600px) {
+    .cards {
+       grid-template-columns: repeat(auto-fit, minmax(15em, 1fr));
+    }
+}
+

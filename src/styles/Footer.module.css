@@ -1,0 +1,153 @@
+.footer {
+    overflow: hidden;
+}
+.footer_container {
+     background-color: #aed5819c;
+    border-top: thick double #32a1ce;
+    height: 49vh;
+    position: relative;
+    display: flex;
+    width: 100%;
+}
+.footer_steps_img {
+    width: 100%;
+    height: 100%;
+}
+.footer_title {
+    font-family: "Joti One", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: green;
+  font-size: 5em;
+  margin-left: 1em;
+  font-size: clamp(2rem, 4.7vw, 5rem);
+}
+.footer_description {
+        position: absolute;
+    top: 8%;
+    right: 17%;
+    font-size: clamp(0.875rem, 1.7vw, 2rem);
+    color: white;
+    font-family: cursive;
+}
+.footer_contact {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    right: 5%;
+    top: 35%;
+    font-size: clamp(0.875rem, 1.3vw, 2rem);
+}
+.footer_contact_title {
+    font-size: clamp(0.875rem, 1.5vw, 2rem);
+}
+.footer_social {
+    display: flex;
+    position: absolute;
+    gap: 1em;
+    right: 2%;
+    top: 83%;
+}
+.footer_quick_links {
+    position: absolute;
+    left: 9%;
+    top: 5%;
+    font-size: clamp(0.875rem, 1.5vw, 2rem);
+}
+.footer_home {
+    position: absolute;
+    left: 32%;
+    top: 18%;
+    text-decoration: none;
+    font-size: clamp(0.875rem, 1.5vw, 2rem);
+}
+.footer_products {
+    position: absolute;
+    left: 48%;
+    top: 32%;
+    text-decoration: none;
+    font-size: clamp(0.875rem, 1.5vw, 2rem);
+}
+.footer_about {
+    position: absolute;
+    left: 66%;
+    top: 47%;
+    text-decoration: none;
+    font-size: clamp(0.875rem, 1.5vw, 2rem);
+}
+.footer_contact_link {
+    position: absolute;
+    left: 82.5%;
+    top: 61%;
+    text-decoration: none;
+    font-size: clamp(0.875rem, 1.5vw, 2rem);
+}
+.quick_links_container {
+    width: 100%;
+    height: 66%;
+    position: relative;
+}
+.footer_column_two {
+    position: relative;
+    width: 49%;
+    height: 100%;
+    background-color: #00000021;
+}
+.footer_column_one {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 51%;
+    height: 100%;
+    background-color: #00000005;
+}
+.footer_copyright {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+@media (max-width: 768px) {
+    .footer_container {
+        flex-direction: column;
+        height: 85vh;
+    }
+    .footer_column_one {
+        width: 100%;
+        height: 58%;
+    }
+    .footer_column_two {
+           width: 100%;
+        /* height: 4vh; */
+        display: flex;
+        flex-direction: column;
+        /* justify-content: space-between; */
+        padding: 0 1em 1em 1em;
+        text-align: center;
+    }
+    .footer_description {
+         position: static; /* resets it */
+    top: auto;        /* reset offsets */
+    right: auto;
+    }
+    .footer_contact {
+         position: static; /* resets it */
+    top: auto;        /* reset offsets */
+    right: auto;
+    }
+    .footer_social {
+         position: static; /* resets it */
+    top: auto;        /* reset offsets */
+    right: auto;
+    display: flex;
+    justify-content: center;
+    margin-top: auto;
+    }
+}
+/* links hover */
+.footer_home:hover, .footer_about:hover, .footer_contact_link:hover, .footer_products:hover {
+    color: white;
+    text-decoration: underline;
+    text-decoration-color: black;
+}

@@ -1,0 +1,44 @@
+.offcanvas {
+    z-index: 1101;
+}
+.offcanvas_open {
+    background-color: aliceblue;
+}
+.navbar {
+    border-bottom: 0.2em solid black;
+    height: 11vh;
+    z-index: 1100;
+}
+.navbar_brand {
+  font-family: "Joti One", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: green;
+}
+.cart_count {
+       top: 12% !important;
+    left: 66%;
+}
+.cart_icon {
+    margin-right: 2%;
+}
+@media (max-width: 991.98px) {
+ .log_in {
+    margin-bottom: 0.6em;
+ }
+}
+.active {
+    color: rgb(124, 181, 37);
+}
+/* link styles moved to global CSS to avoid CSS Modules purity error */
+/* cart hover */
+.cart_icon {
+  font-size: 2rem;
+  color: black;
+  transition: color 0.1s ease;
+}
+
+.cart_icon:hover {
+  color: red; 
+}
+

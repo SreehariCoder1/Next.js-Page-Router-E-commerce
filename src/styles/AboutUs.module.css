@@ -1,0 +1,12 @@
+.main_container {
+        display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.content {
+        text-align: center;
+    padding: 6em 2em 2em 2em;
+    height: 87vh;
+    font-family: "Joti One", serif;
+    background-color: antiquewhite;
+}

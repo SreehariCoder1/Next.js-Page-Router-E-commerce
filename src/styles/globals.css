@@ -1,0 +1,11 @@
+@import './global.css';
+
+/* Global link styles, formerly in Navbar.module.css */
+.nav-link {
+  text-decoration: none !important;
+}
+.nav-link:hover {
+  text-decoration: underline !important;
+}
+
+

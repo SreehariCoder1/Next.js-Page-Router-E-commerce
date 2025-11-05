@@ -1,0 +1,67 @@
+.main_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2em;
+    background-color: darkgrey;
+}
+.detail_cart {
+    width: 50%;
+    border: 0.1em dotted red;
+    border-radius: 1em;
+    padding: 1em;
+    background-color: floralwhite;
+    box-shadow: 0 0.1em 1.1em rgb(0 0 0 / 36%);
+}
+.upper_section {
+    display: flex;
+    justify-content: center;
+}
+.sub_upper_section {
+    text-align: center;
+}
+.product_image {
+    width: 50%;
+}
+@media screen and (max-width: 768px) {
+  .detail_cart {
+    width: 80%;
+  }
+}
+/* item add message */
+.added_message {
+   color: black;
+    background-color: beige;
+    position: fixed;
+    top: 13%;
+    right: 0.5%;
+    text-align: center;
+    padding: 0.3em;
+    border: 0.1em dotted;
+    border-radius: 2em 1em 2em 1em;
+}
+/* Button */
+.first_btn {
+      background: #3949AB;
+     color: #fff; 
+     text-decoration: none; 
+    padding: 0.5em 1em;
+    border-radius: 0.5em;
+    font-size: 0.9em;
+    font-weight: 600;
+    border: 0;
+    }
+.second_btn {
+    background: white;
+     color: #3949AB; 
+    /* text-decoration: none; */
+    padding: 0.5em 1em;
+    border-radius: 0.5em;
+    font-size: 0.9em;
+    font-weight: 600;
+    border: 0.1em solid #1d4ed8;
+    cursor: default !important;
+}
+.first_btn:hover {
+    background-color: black;
+}

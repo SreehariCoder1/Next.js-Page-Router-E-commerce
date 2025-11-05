@@ -1,0 +1,76 @@
+.hero_image_div {
+  height: 89vh;
+  background-image: 
+    url('../assets/images/hero_image.jpg'),
+    linear-gradient(
+      270deg, 
+      #000000,  
+      #8b0000,   
+      #ff0000,  
+      #00008b,   
+      #1e90ff,  
+      #000000    
+    );
+
+  background-size: contain, 800% 800%;
+  background-position: center, 0% 50%;
+  background-repeat: no-repeat;
+  animation: fluidGradient 12s ease infinite;
+  margin-bottom: 1em;
+}
+
+@keyframes fluidGradient {
+  0%   { background-position: center, 0% 50%; }
+  50%  { background-position: center, 100% 50%; }
+  100% { background-position: center, 0% 50%; }
+}
+.hero_content {
+      background-color: #ffffffc7;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1em;
+}
+.hero_content h1 {
+  font-size: clamp(2rem, 5vw, 4rem); /* responsive font */
+  margin-bottom: 1rem;
+  color: black;
+}
+
+.hero_content p {
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+  color: black;
+  font-weight: 700;
+}
+
+.hero_content button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #ff0000;
+  color: white;
+  cursor: pointer;
+}
+.hero_content button:hover {
+  background-color: black;
+}
+.ad_banner_div {
+  width: 94vw;
+  display: flex;
+  justify-content: center;
+  margin: 2em auto 2em auto;
+}
+.ad_banner, .ad_banner_two {
+  width: 50%;
+}
+.get_started_link {
+  text-decoration: none;
+  color: white;
+}

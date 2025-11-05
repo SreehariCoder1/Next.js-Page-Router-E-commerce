@@ -1,0 +1,8 @@
+@media (max-width: 768px) {
+  .carousel_img {
+    height: 40vh;
+    object-fit: cover;
+  }
+}
+
+
